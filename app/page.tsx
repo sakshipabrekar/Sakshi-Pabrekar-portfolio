@@ -481,10 +481,10 @@ export default function Portfolio() {
             })}
           </div>
 
-       <div className="mt-10 flex flex-wrap justify-center gap-3">
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
             <Button asChild className="bg-indigo-500 hover:bg-indigo-400">
-              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-                <MessageCircle className="mr-2 h-4 w-4" /> Say hello on WhatsApp
+              <a href={`mailto:${EMAIL}`}>
+                <Mail className="mr-2 h-4 w-4" /> Say hello
               </a>
             </Button>
             <Button asChild variant="outline" className="border-slate-600 bg-transparent text-white hover:bg-slate-800 hover:text-white">

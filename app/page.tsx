@@ -194,7 +194,7 @@ export default function Portfolio() {
   const download = () => {
     const a = document.createElement("a");
     a.href = RESUME;
-    a.download = "Sakshi_Pabrekar_Resume.pdf";
+    a.download = "sakshi_pabrekar_developer.pdf";
     a.click();
   };
 
@@ -204,7 +204,7 @@ export default function Portfolio() {
       <header className="fixed top-0 z-50 w-full border-b border-slate-200 bg-white/90 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
           <button onClick={() => go("home")} className="text-lg font-bold text-slate-900">
-            Sakshi<span className="text-indigo-600">.</span>
+            Sakshi Pabrekar<span className="text-indigo-600">.</span>
           </button>
           <nav className="hidden gap-1 md:flex">
             {nav.map((n) => (
@@ -243,7 +243,7 @@ export default function Portfolio() {
               Open to opportunities
             </Badge>
             <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-6xl">
-              Hi, I’m Sakshi.
+              Hi, I’m Sakshi Pabrekar
               <br />
               <span className="text-indigo-600">Full Stack .NET Developer.</span>
             </h1>
@@ -481,10 +481,10 @@ export default function Portfolio() {
             })}
           </div>
 
-          <div className="mt-10 flex flex-wrap justify-center gap-3">
+       <div className="mt-10 flex flex-wrap justify-center gap-3">
             <Button asChild className="bg-indigo-500 hover:bg-indigo-400">
-              <a href={`mailto:${EMAIL}`}>
-                <Mail className="mr-2 h-4 w-4" /> Say hello
+              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
+                <MessageCircle className="mr-2 h-4 w-4" /> Say hello on WhatsApp
               </a>
             </Button>
             <Button asChild variant="outline" className="border-slate-600 bg-transparent text-white hover:bg-slate-800 hover:text-white">

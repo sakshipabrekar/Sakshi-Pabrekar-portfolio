@@ -29,7 +29,7 @@ const LINKEDIN = "https://www.linkedin.com/in/sakshi-pabrekar-b53b1422b";
 const EMAIL = "pabrekarsakshi08@gmail.com";
 const PHONE_DISPLAY = "+91 8369907194";
 const PHONE_LINK = "tel:+918369907194";
-const RESUME = "/sakshi_pabrekar_software_developer.pdf";
+const RESUME = "/sakshi_pabrekar_full stack developer.pdf";
 
 const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600";
